@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <a img="icone-acceuil.png"> </a>
+        <a href="PS5"> PS5</a>
+        <a href="Jeux"> Jeux</a>
+        <a href="PS Plus"> PS Plus</a>
+        <a href="Accessoires"> Accessoires</a>
+        <a href="Actualites"> Actualités</a>"
+        <a href="Assistance"> Assistance</a>
+        <a href="Connexion"> Connexion</a>
+</nav>
+</head>
