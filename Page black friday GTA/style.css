@@ -1,0 +1,453 @@
+/* Réinitialisation et police globale */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #061138;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Barre noire SONY tout en haut */
+.top-sony {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: right;
+    padding: 6px 24px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+/* Barre de navigation blanche */
+.navbar {
+    background-color: #ffffff;
+    color: #1f1f1f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 32px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.logo-nav {
+    height: 28px;
+    width: auto;
+    display: block;
+}
+
+.nav-links a:hover {
+    color: #0070d1;
+}
+
+.btn-connexion {
+    background-color: #0070d1;
+    color: #ffffff;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-connexion:hover {
+    background-color: #005bb5;
+}
+
+/* Bannière Hero Black Friday */
+.hero {
+    background: radial-gradient(circle at 50% 45%, #4a158c 0%, #150e56 45%, #061138 100%);
+    text-align: center;
+    padding: 70px 20px 90px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.hero-badge-top {
+    font-size: 20px;
+    letter-spacing: 6px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.hero-promo-title {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero-promo-big {
+    display: inline-block;
+    background-color: #b11386;
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 900;
+    padding: 2px 20px;
+    margin: 4px 0;
+    letter-spacing: 2px;
+}
+
+.hero-promo-sub {
+    display: block;
+    width: fit-content;
+    margin: 6px auto 32px;
+    background-color: #7c188c;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 16px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+
+.hero p {
+    font-size: 14px;
+    color: #d6dcf5;
+    max-width: 540px;
+    margin: 0 auto 28px;
+}
+
+.btn-blanc {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 25px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-blanc:hover {
+    background-color: #e6e6e6;
+    transform: scale(1.03);
+}
+
+/* Section Grille des Offres */
+.offres-section {
+    background-color: #061138;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 50px 24px 70px;
+}
+
+.offres-section h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.grille-jeux {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px 24px;
+}
+
+.carte-jeu {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease;
+}
+
+.carte-jeu:hover {
+    transform: translateY(-6px);
+}
+
+.jaquette {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #132257;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.jaquette img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.badge-promo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #d91b8f;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.titre-jeu {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+.prix {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.prix del {
+    color: #8c98c2;
+    margin-right: 6px;
+}
+
+.offres-footer {
+    text-align: center;
+    margin-top: 48px;
+}
+
+.btn-orange {
+    display: inline-block;
+    background-color: #d94e1f;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 26px;
+    border-radius: 25px;
+    margin-bottom: 24px;
+    transition: background-color 0.2s;
+}
+
+.btn-orange:hover {
+    background-color: #f05a28;
+}
+
+.mentions-offres {
+    font-size: 12px;
+    color: #a9b4d9;
+}
+
+/* Section PlayStation Plus (fond blanc) */
+.ps-plus-section {
+    background-color: #ffffff;
+    color: #1f1f1f;
+    padding: 70px 24px;
+}
+
+.ps-plus-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.ps-plus-texte {
+    flex: 1;
+}
+
+.ps-plus-logo {
+    color: #f5b400;
+    font-weight: 800;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.ps-plus-texte h2 {
+    font-size: 32px;
+    font-weight: 400;
+    color: #1f1f1f;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.ps-plus-texte p {
+    font-size: 15px;
+    color: #555555;
+    margin-bottom: 26px;
+    max-width: 480px;
+}
+
+.btn-bleu {
+    display: inline-block;
+    background-color: #0070d1;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 25px;
+    transition: background-color 0.2s;
+}
+
+.btn-bleu:hover {
+    background-color: #005bb5;
+}
+
+.ps-plus-image {
+    flex: 1.2;
+}
+
+.ps-plus-image img {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    display: block;
+}
+
+/* Pied de page bleu PlayStation */
+footer {
+    background-color: #00439c;
+    color: #ffffff;
+    padding: 50px 24px 35px;
+    font-size: 13px;
+}
+
+.footer-container {
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.footer-logo img {
+    height: 36px;
+    margin-bottom: 35px;
+}
+
+.liste_footer {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.informations_générales span {
+    display: block;
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.informations_générales ul {
+    list-style: none;
+}
+
+.informations_générales li {
+    margin-bottom: 10px;
+    color: #dce8fa;
+    cursor: pointer;
+}
+
+.informations_générales li:hover {
+    text-decoration: underline;
+}
+
+.réseaux {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.réseaux img {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+.footer-sie {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-sie p {
+    font-size: 11px;
+    color: #dce8fa;
+    max-width: 750px;
+}
+
+.législation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 24px;
+    font-size: 12px;
+}
+
+.politiques {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: #dce8fa;
+}
+
+.politiques span {
+    cursor: pointer;
+}
+
+.politiques span:hover {
+    text-decoration: underline;
+}
+
+/* Responsive pour tablettes et mobiles */
+@media (max-width: 960px) {
+    .grille-jeux {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ps-plus-container {
+        flex-direction: column;
+    }
+
+    .liste_footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .nav-links a:not(:first-child) {
+        display: none;
+    }
+
+    .grille-jeux {
+        grid-template-columns: 1fr;
+    }
+
+    .liste_footer {
+        grid-template-columns: 1fr;
+    }
+}
