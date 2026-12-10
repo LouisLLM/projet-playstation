@@ -1,0 +1,241 @@
+:root {
+  --blanc: #ffffff;
+  --texte-principal: #1f2937;
+  --texte-gris: #6b7280;
+  --bleu-ps: #00439c;
+  --bleu-hover: #003780;
+  --fond-sombre: #020917;
+  --fond-bleu-nuit: #08295c;
+  --arrondi-bouton: 999px;
+}
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--texte-principal);
+  background-color: var(--blanc);
+}
+
+/* 3. Barre de navigation (premier <header>) */
+header:first-of-type {
+  background-color: var(--blanc);
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+header:first-of-type a {
+  text-decoration: none;
+  color: var(--texte-principal);
+  font-size: 14px;
+}
+
+header:first-of-type a:hover {
+  color: var(--bleu-ps);
+}
+
+/* Bouton "Connexion" (dernier lien du 1er header) */
+header:first-of-type a:last-of-type {
+  margin-left: auto;
+  background-color: var(--bleu-ps);
+  color: var(--blanc);
+  padding: 8px 16px;
+  border-radius: var(--arrondi-bouton);
+  font-weight: bold;
+}
+
+/* 4. Bannière Erreur 404 (deuxième <header>) */
+header:nth-of-type(2) {
+  background: radial-gradient(circle at 75% 45%, var(--fond-bleu-nuit), var(--fond-sombre) 72%);
+  color: var(--blanc);
+  padding: 50px 32px;
+}
+
+header:nth-of-type(2) > div {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+header:nth-of-type(2) h1 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+header:nth-of-type(2) h2 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+
+header:nth-of-type(2) p {
+  max-width: 480px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d1d5db;
+  margin-bottom: 22px;
+}
+
+/* Bouton blanc "Rechercher quelque chose" */
+header:nth-of-type(2) nav a {
+  display: inline-block;
+  background-color: var(--blanc);
+  color: var(--fond-sombre);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: var(--arrondi-bouton);
+  margin-bottom: 24px;
+}
+
+header:nth-of-type(2) img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* 5. Les 3 blocs <main> alignés côte à côte */
+body {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+header:first-of-type,
+header:nth-of-type(2),
+footer {
+  width: 100%;
+}
+
+main {
+  width: 33.333%;
+  padding: 64px 28px;
+  text-align: center;
+  background-color: var(--blanc);
+}
+
+main img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+
+main p:first-of-type {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: var(--texte-gris);
+  margin-bottom: 8px;
+}
+
+main h1 {
+  font-size: 26px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+main p:nth-of-type(2) {
+  font-size: 14px;
+  color: var(--texte-gris);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+main a {
+  display: inline-block;
+  background-color: var(--bleu-ps);
+  color: var(--blanc);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 9px 18px;
+  border-radius: var(--arrondi-bouton);
+}
+
+main a:hover {
+  background-color: var(--bleu-hover);
+}
+
+/* 6. Footer bleu PlayStation */
+footer {
+  background-color: var(--bleu-ps);
+  color: var(--blanc);
+  padding: 44px 32px 28px;
+}
+
+footer > div:first-child img {
+  height: 28px;
+  width: auto;
+  margin-bottom: 28px;
+}
+
+.liste_footer {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.informations_générales span {
+  display: block;
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.informations_générales ul {
+  list-style: none;
+}
+
+.informations_générales li {
+  font-size: 12px;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.réseaux {
+  display: flex;
+  gap: 10px;
+}
+
+.réseaux img {
+  width: 22px;
+  height: 22px;
+}
+
+/* Bloc mentions légales et pays */
+.législation {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+  font-size: 11px;
+}
+
+.politiques {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* 7. Responsive sur petit écran */
+@media (max-width: 850px) {
+  main {
+    width: 100%;
+    padding: 40px 20px;
+  }
+
+  .liste_footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
